@@ -1,5 +1,5 @@
 
-!pip install -q streamlit
+pip install -q streamlit
 
 
 import pandas as pd
