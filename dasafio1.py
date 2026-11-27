@@ -1,7 +1,4 @@
 
-pip install -q streamlit
-
-
 import pandas as pd
 
 import plotly.express as px
