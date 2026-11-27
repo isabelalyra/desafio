@@ -4,7 +4,7 @@ import streamlit as st
 
 st.set_page_config( layout='wide')
 
-df = pd.read_csv('vacinacao_limpo.csv')
+df = pd.read_csv('vacinacao_corrigido.csv')
 
 st.set_page_config(page_title = 'Dados de vacinação')
 
