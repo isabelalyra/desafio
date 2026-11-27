@@ -62,8 +62,6 @@ fig3c = px.histogram(filtro3c, x = 'date', y = 'daily_vaccinations',
 fig3c.update_layout(xaxis_title = 'Data', yaxis_title='N° vacinação diária')
 
 
-!pip install -q streamlit
-
 import pandas as pd
 import plotly.express as px
 import streamlit as st
